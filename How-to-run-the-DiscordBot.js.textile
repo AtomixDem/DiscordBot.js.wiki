@@ -12,3 +12,4 @@ Now we are ready to execute the few commands to start the bot. First of all let'
 <pre><code>$ npm init</code></pre>
 
 Immediately after we should click a few times on the enter key until a message appears where it will ask us if we would like to initialize everything, write "Yes" and send.
+Once you have finished this step you will have created a file called "package.json" where you can change some things. Now you can choose two ways, you can create a file called index.js and paste all the code in there, or in the package.json file rename to main with your file name. In addition, you can also set the name of the bot (attention, it will not be what you see on Discord), a description and the development version.
