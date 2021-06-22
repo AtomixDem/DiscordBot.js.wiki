@@ -1,0 +1,5 @@
+Once we have created the file and inserted all the code to be executed by our bot, we must start it to make it work on our server.In this Wiki I will use the "Visual Studio Code":https://code.visualstudio.com/download program to start the bot but these actions can also be done from the terminal!
+To start it you must first install libraries:
+
+The first thing to do is to install Node.js on our computer. You can download it for free from "here":https://nodejs.org/en/! Once downloaded, open it and perform the steps you see until it is successfully installed.
+Once this is done open Visual Studio Code (or the terminal, depending on how you want to host it) and open the terminal window by clicking on View > Terminal
